@@ -1,0 +1,10 @@
+audio
+.venv
+.env
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.db
+*.sqlite3
